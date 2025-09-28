@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Voyager</title>
+    <!-- bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- bootstrap icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <!-- owl carousel min css -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- owl carousel theme.min.css -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <!-- animation on scroll cdn -->
+       <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+       <!-- swiper cdn -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+       <!-- map cdn -->
+       <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+       <!-- custom css style sheet -->
+       <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md fixed-top custom-nav shadow">
+    <div class="container-fluid">
+    <!-- nav bar logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/nav_logo.png" alt="logo" width="60" height="60" class="ms-5" >
+      
+    </a>
+  
+  <!-- toggler button for mobile nav -->
+   <button class="navbar-toggler bg-warning" type="button" data-bs-toggle="collapse"
+  data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false"
+  aria-label="Toggle navigation">
+ <span class="navbar-toggler-icon"></span>
+  </button>
+  <!-- nav bar links  -->
+  <div class="collapse navbar-collapse justify-content-end align-items-center" id="main-nav">
+  <ul class="navbar-nav fs-5">
+       
+   <li class="nav-item"><a class="nav-link custom-link" href="#wonders">7 Wonders</a></li>
+   <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle custom-link" href="#zones" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Zones
+    </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item custom-link" href="#north">North</a></li>
+              <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item custom-link" href="#south">South</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item custom-link" href="#east">East</a></li>
+              <li><hr class="dropdown-divider"></li>
+               <li><a class="dropdown-item custom-link" href="#west">West</a></li>
+      </ul>
+      </li>
+      <li class="nav-item"><a class="nav-link custom-link" href="#gallery">Gallery</a></li>
+      <li class="nav-item"><a class="nav-link custom-link" href="#traveloptions">Travel Options</a></li>
+        <li class="nav-item"><a class="nav-link custom-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link custom-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link custom-link" href="#feedback">Feedback</a></li>
+        <li class="nav-item"><a class="nav-link custom-link me-4" href="#contact">Contact</a></li>
+      </ul>
+    </div>  
+    </div>
+   </nav>
+<!-- carousel -->
+<div id="mycarousel" class="carousel slide">
+  
+  <div class="carousel-inner">
+    <div class="carousel-item active bg-1">
+      <div class="carousel-caption">
+        <h5 class="fs-md-2">Welcome to <span class="text-warning"> Time Voyager </span></h5>
+        <p class="fst-italic">Embark on a journey where history comes alive and every monument tells a story</p>
+        <a href="#wonders" class="btn btn-warning btn-lg">Navigate the Wonders</a>
+      </div>
+    </div>
+    <div class="carousel-item bg-2">
+      <div class="carousel-caption">
+        <h5 class="fs-md-2">Welcome to <span class="text-warning"> Time Voyager </span></h5>
+        <p>Embark on a journey where history comes alive and every monument tells a story</p>
+         <a href="#wonders" class="btn btn-warning btn-lg ">Navigate the Wonders</a>
+      </div>
+    </div>
+    <div class="carousel-item bg-3">
+      <div class="carousel-caption">
+        <h5 class="fs-md-2" >Welcome to <span class="text-warning"> Time Voyager </span></h5>
+        <p>Embark on a journey where history comes alive and every monument tells a story</p>
+         <a href="#wonders" class="btn btn-warning btn-lg">Navigate the Wonders</a>
+      </div>
+    </div>
+  </div>
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"><img src="images/west_carousel.jpg" alt="" class="d-block w-100 img-fluid"></button>
+    <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="1" aria-label="Slide 2"><img src="images/north_carousel.jpg" alt="" class="d-block w-100 img-fluid" ></button>
+    <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="2" aria-label="Slide 3"><img src="images/Petra.jpg" alt="" class="d-block w-100 img-fluid"></button>
+  </div>
+  </div>
+
+
+
+<!-- 7 wonders -->
+<section id="wonders" class="py-3 ">
+<div class="container mt-5">
+  <h2 class="mb-1 mt-5 text-center fw-bold" style="color: #1a1a1a;" >SEVEN WONDERS OF THE WORLD</h2>
+  <h2 class="mb-4 mt-2 text-center fs-4 fw-semibold fst-italic" style="color: #996515;" 
+>"Explore the seven eternal symbols of wonder, legacy, and imagination"
+</h2>
+<div class="row g-4">
+  <!-- great wall of china -->
+  <div class="col-md-4 col-sm-6 col-12" data-aos="fade-right" data-aos-delay="0" data-aos-duration="1000">
+    <div class="card rounded-3 h-100 custom-card">
+  <img src="images/north_carousel.jpg" class="card-img-top rounded-2 img-fluid">
+  <div class="card-body text-center">
+    <h5 class="card-title fw-bold">Great Wall of China</h5>    
+    <p class="card-text fst-italic" >“Over 13,000 miles of strength, unity, and ancient defense.”</p>
+    <p class="card-text">One of the world’s most iconic landmarks, built to protect and inspire for centuries.</p>
+    <!-- location of wall of china --> 
+
+      <button class="btn btn-outline-warning btn-lg mt-3 justify-content-center map-btn" onclick= "window.open('https://maps.app.goo.gl/GYJpSLhqnHzfGULL9','_blank')" >
+      <i  class="bi bi-pin-map-fill me-1 " > View on Map
+      </i>
+      </button>
+  </div>
+</div>
+</div>
+<!-- Christ the Redeemer -->
+ <div class=" col-md-4 col-sm-6 col-12" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+  <div class="card  rounded-3 h-100 custom-card">
+    <img src="images/ChristtheRedeemer.jpg" class="card-img-top rounded-2 img-fluid">
+    <div class="card-body text-center">
+      <h5 class="card-title fw-bold">Christ the Redeemer</h5>
+      <p class="card-text fst-italic"> “Arms wide open, embracing the world with peace.”
+     </p>
+     <p class="card-text">Towering over Rio, this symbol of faith and unity watches over millions with grace.</p>
+     <!-- location of christ the Redeemer -->
+       <button class="btn btn-outline-warning btn-lg mt-3 justify-content-center map-btn" onclick="window.open('https://maps.app.goo.gl/MtT1KjGMTStc1Hbs9','_blank')">
+        <i class="bi bi-pin-map-fill me-1 rotate-on-hover" >View on Map</i>
+       </button>
+    </div>
+  </div>
+ </div>
+ <!--Petra  -->
+  <div class=" col-md-4 col-sm-6 col-12" data-aos="fade-left" data-aos-delay="400" data-aos-duration="1000">
+  <div class="card rounded-3 h-100 custom-card ">
+    <img src="images/Petra.jpg" class="card-img-top rounded-2 img-fluid">
+    <div class="card-body text-center">
+      <h5 class="card-title fw-bold">
+        Petra
+      </h5>
+      <p class="card-text fst-italic" >“A city carved from rose-red stone, timeless and majestic.”</p>
+      <p class="card-text" >The lost city of Petra, where architecture and nature merge into breathtaking history.</p>
+      <!-- location of petra -->
+        <button class="btn btn-outline-warning btn-lg mt-3 justify-content-center map-btn" onclick="window.open('https://share.google/MtBscNndchEP8VJBM','_blank')">
+        <i class="bi bi-pin-map-fill me-1 rotate-on-hover" >View on Map</i>
+       </button>
+    </div>
+  </div>
+  </div>
+  <!--  Machu Picchu -->
+  <div class="col-md-4 col-sm-6 col-12" data-aos="fade-left" data-aos-delay="0" data-aos-duration="1000">
+    <div class="card  rounded-3 h-100 custom-card">
+      <img src="images/MachuPicchu.jpg"  class="card-img-top rounded-2 img-fluid">
+      <div class="card-body text-center">
+      <h5 class="card-title fw-bold">Machu Picchu</h5>
+ <p class="card-text fst-italic">“The hidden city in the clouds, a wonder of Incan brilliance.”
+     </p>
+<p class="card-text">
+  A mystical mountaintop sanctuary that reflects ancient ingenuity and sacred beauty.
+</p>
+<!-- location of Machu Picchu -->
+  <button class="btn btn-outline-warning btn-lg mt-3 justify-content-center map-btn" onclick="window.open('https://maps.app.goo.gl/mZsF7GJQUpPR3rkN6','_blank')">
+        <i class="bi bi-pin-map-fill me-1 rotate-on-hover" >View on Map</i>
+       </button>
+    </div>
+    </div>
+  </div>
+  <!-- Chichen Itza -->
+   <div class="col-md-4 col-sm-6 col-12" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+    <div class="card rounded-3 h-100 custom-card">
+      <img src="images/Chichén Itzá.jpg"  class="card-img-top rounded-2 img-fluid">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bold">
+          Chichén Itzá
+        </h5>
+       <p class="card-text fst-italic"> “Where the sun meets the stone in perfect harmony.”
+     </p>
+     <p class="card-text">A masterpiece of Mayan astronomy, culture, and power etched in pyramid form.</p>
+      <!--location of Chichén Itzá -->
+      <button class="btn btn-outline-warning btn-lg mt-3 justify-content-center map-btn" onclick="window.open('https://maps.app.goo.gl/5p3wZEXpXc9dsr9m9','_blank')">
+        <i class="bi bi-pin-map-fill me-1 rotate-on-hover" >View on Map</i>
+       </button>
+      </div>
+    </div>
+   </div>
+   <!-- Colosseum -->
+    <div class=" col-md-4 col-sm-6 col-12" data-aos="fade-right" data-aos-delay="400" data-aos-duration="1000">
+  <div class="card  rounded-3 h-100 custom-card ">
+    <img src="images/west_carousel.jpg" class="card-img-top rounded-2 img-fluid">
+ <div class="card-body text-center">
+      <h5 class="card-title fw-bold">Colosseum</h5>
+      <p class="card-text fst-italic"> “Echoes of gladiators, courage, and timeless grandeur.”
+     </p>
+     <p class="card-text">The heart of ancient Rome, where history, spectacle, and strength still live on.</p>
+     <!-- location of colosseum -->
+      <button class="btn btn-outline-warning btn-lg mt-3 justify-content-center map-btn" onclick="window.open('https://maps.app.goo.gl/ySdVqpgfYmV6rJkF7','_blank')">
+        <i class="bi bi-pin-map-fill me-1 rotate-on-hover" >View on Map</i>
+       </button>
+     </div>
+    </div>
+   </div>
+<!-- Taj Mahal -->
+  <div class=" col-md-4 col-sm-6 col-12 mx-auto" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="400">
+  <div class="card  rounded-3 h-100 custom-card ">
+    <img src="images/tajmahal.jpg" class="card-img-top img-fluid  rounded-2">
+    <div class="card-body text-center">
+      <h5 class="card-title fw-bold">Taj Mahal</h5>
+      <p class="card-text fst-italic " style="color: #DDDDDD;"> “An eternal symbol of love, carved in marble perfection.”
+     </p>
+     <p class="card-text" style="color: #DDDDDD;">A breathtaking mausoleum where art, devotion, and beauty stand timeless.</p>
+     <!-- location of Taj Mahal-->
+       <button class="btn btn-outline-warning btn-lg mt-3 justify-content-center map-btn" onclick="window.open('https://maps.app.goo.gl/uvNhKAfYq2fyCv3WA','_blank')">
+        <i class="bi bi-pin-map-fill me-1 rotate-on-hover" >View on Map</i>
+       </button>
+    </div>
+  </div>
+ </div>
+</div>
+</div>
+<div class="download-section" data-aos="zoom-in-right" data-aos-delay="200" data-aos-duration="1500" data-aos-easing="ease-in-out">
+  <h2>Discover More
+</h2>
+  <p>
+Unlock timeless stories with the Seven Wonders Word guide.</p>
+  <a href="pdf_files/7_wonders.pdf" target="_blank" download class="btn btn-outline-warning btn-lg mt-3 ps-4 pe-4"data-aos="fade-down"
+        data-aos-duration="1000"
+        data-aos-delay="0" >
+     <i class="bi bi-file-earmark-arrow-down-fill" >
+       Download
+      </i>
+      </a>
+</div>
+</section>
+<!-- zones -->
+<section id="zones">
+  <div class="container">
+    <div class="text-center mb-5 mt-5">
+      <div class="d-flex align-items-center justify-content-center mb-3">
+        <i class="bi bi-compass-fill fs-2 me-2 "
+        data-aos="fade-right" 
+        data-aos-duration="1500"
+        data-aos-delay="0" ></i>
+    <h2 class="  mb-1 text-center fw-bold fs-1" style="color: #1a1a1a;" data-aos="fade-up" data-aos-duration="1800" data-aos-delay="200">Explore Monuments by Zones</h2>
+      </div>
+    <p class="mb-4 mt-2 text-center fs-4 fst-italic fw-semibold" style="color: #996515;">Uncover heritage treasures across every zone</p>
+    </div>
+    <div class="row g-4">
+      <!-- North zone -->
+       <div id="north">
+       <div class="col-12">
+        <div class="zone-card-big">
+          <img src="images/liberty.jpg">
+          <div class="zone-overlay-big">
+            <h3 class="fs-3" style="color: #DDDDDD;">Unveil the Monuments of the North</h3>
+            <a href="pdf_files/northern_zone_monuments.pdf"target="_blank" download class="btn btn-outline-warning btn-lg mt-3 ps-4 pe-4">
+              <i class="bi bi-file-earmark-arrow-down-fill">Explore North</i>
+            </a>
+          </div>
+        </div>
+       </div>
+       </div>
+<!-- South Zone -->
+ <div id="south">
+ <div class="col-12">
+  <div class="zone-card-big">
+   <img src="images/centro.jpg">
+  <div class="zone-overlay-big">
+  <h3 class="fs-3" style="color: #DDDDDD;"
+  > Step Into South's Monuments</h3>
+     <a href="pdf_files/Southern_Zone_Monuments .pdf" target="_blank" download class="btn btn-outline-warning btn-lg mt-3 ps-4 pe-4">
+  <i class="bi bi-file-earmark-arrow-down-fill">Explore South</i>
+        </a>
+        </div>
+      </div>
+    </div>
+    </div>
+  <!-- east zone -->
+    <div id="east">
+ <div class="col-12">
+  <div class="zone-card-big">
+   <img src="images/burj.jpg">
+  <div class="zone-overlay-big">
+  <h3 class="fs-3" style="color: #DDDDDD;"> Discover the Wonders of the East</h3>
+     <a href="pdf_files/eastern_zone_monuments.pdf" target="_blank" download class="btn btn-outline-warning btn-lg mt-3 ps-4 pe-4">
+  <i class="bi bi-file-earmark-arrow-down-fill">Explore East</i>
+        </a>
+        </div>
+      </div>
+    </div>
+    </div>
+    <!-- West Zone -->
+      <div id="west">
+ <div class="col-12">
+  <div class="zone-card-big">
+   <img src="images/Eiffeltower.jpg">
+  <div class="zone-overlay-big">
+  <h3 class="fs-3" style="color: #DDDDDD;"> Explore the Marvels of the West</h3>
+     <a href="pdf_files/western_zone_monuments.pdf" target="_blank" download class="btn btn-outline-warning btn-lg mt-3 ps-4 pe-4">
+  <i class="bi bi-file-earmark-arrow-down-fill">Explore West</i>
+        </a>
+        </div>
+      </div>
+    </div>
+    </div>
+    </div>
+  </div>
+</section>
+  <!-- Gallery -->
+   <section id="gallery">
+  <div class="container">
+  <div class="text-center mb-4 mt-5">
+    <h2 class="mt-5 mb-1 text-center fw-bold fs-1" style="color: #1a1a1a;"> <i class="bi bi-images text-warning me-2"></i>TimeVoyager Gallery</h2>
+    <p class=" mt-2 text-center fw-semibold fst-italic fs-4" style="color: #996515;">
+      Where history comes alive in every image
+    </p>
+  </div>
+  <div class="d-flex align-items-center justify-content-center mb-3">
+  
+  <i class="bi bi-bank fs-2 me-2" 
+     style="color: #1a1a1a;" 
+     data-aos="fade-right" 
+     data-aos-duration="1000">
+  </i>
+  <h2 class="mb-0 fw-bold fs-3" 
+      style="color: #1a1a1a;" 
+      data-aos="fade-up" 
+      data-aos-duration="1000" 
+      data-aos-delay="200">
+    Where Legends, Liberty, and Legacy Stand
+  </h2>
+</div>
+
+  <div class="owl-carousel owl-theme" id="north_zone">
+    <div class="item">
+      <div class="card">
+        <img src="images/stonehenge.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+        <h4 class="card-title">Stonehenge</h4>
+        <div class="card-text">
+          <p><i class="bi bi-geo-alt-fill me-1"> </i> UK</p>      
+        </div>
+        </div>
+      </div>
+    </div>
+  <div class="item">
+    <div class="card">
+      <img src="images/LincolnMemorial.jpg" class="img-fluid rounded-3" style="height: 230px;">
+      <div class="card-body">
+        <h4 class="card-title">Lincoln Memorial</h4>
+        <div class="card-text">
+          <p><i class="bi bi-geo-alt-fill me-1"></i>USA</p>          
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="item">
+  <div class="card">
+    <img src="images/liberty.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Statue of Liberty</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill me-1"></i>USA</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/Newgrange.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Newgrange</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill me-1"></i>Ireland</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/NeuschwansteinCastle.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Neuschwanstein Castle</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill me-1"></i>Germany</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/EdinburghCastle.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Edinburgh Castle</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill me-1"></i>Scotland</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/BuckinghamPalace.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Buckingham Palace</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill me-1"></i>UK</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/TowerofLondon.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Tower of London</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill me-1"></i>UK</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/Mont_Saint_Michel.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Mont-Saint-Michel</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill me-1"></i>France</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/BrandenburgGate.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Brandenburg Gate</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill me-1"></i>Germany</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+  <div class="d-flex align-items-center justify-content-center mb-3">
+    <i class="bi bi-buildings fs-2 me-2"
+    style="color: #1a1a1a;" 
+     data-aos="fade-right" 
+     data-aos-duration="1000"></i>
+     <h2 class="mb-0 fw-bold fs-3" 
+      style="color: #1a1a1a;" 
+      data-aos="fade-up" 
+      data-aos-duration="1000" 
+      data-aos-delay="100" >
+    Sacred Stones, Imperial Thrones
+  </h2>
+  </div>
+<div class="owl-carousel owl-theme" id="east_zone">
+  <div class="item">
+    <div class="card">
+      <img src="images/GöbekliTepe.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+      <div class="card-body">
+        <h4 class="card-title">Göbekli Tepe</h4>
+        <div class="card-text">
+          <p><i class="bi bi-geo-alt-fill me-1"></i>Turkey</p>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="item">
+  <div class="card">
+    <img src="images/ForbiddenCity.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Forbidden City</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill"></i>China</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/TempleofHeaven.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Temple of Heaven</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill"></i>China</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/TerracottaArmy.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Terracotta Army</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill"></i>China</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/AngkorWat.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Angkor Wat</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill"></i>Cambodia</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/BorobudurTemple.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Borobudur Temple</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill"></i>Indonesia</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/shwedagon.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Shwedagon Pagoda</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill"></i>Myanmar</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/Kiyomizu_dera.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Kiyomizu-dera</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill"></i>Japan</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/Todai_jiTemple.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Todai-ji Temple</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill"></i>Japan</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item">
+  <div class="card">
+    <img src="images/HimejiCastle.jpg" class="img-fluid rounded-3" style="height: 230px;">
+    <div class="card-body">
+      <h4 class="card-title">Himeji Castle</h4>
+      <div class="card-text">
+        <p><i class="bi bi-geo-alt-fill"></i>Japan</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+  <div class="d-flex align-items-center justify-content-center mb-3 ">
+    <i class="bi bi-globe fs-2 me-2"
+    style="color: #1a1a1a;"
+    data-aos="fade-right"
+    data-aos-duration="1000">
+  </i>
+    <h2 class="mb-0 fw-bold fs-3" 
+      style="color: #1a1a1a;" 
+      data-aos="fade-up" 
+      data-aos-duration="1000" 
+      data-aos-delay="100">
+    Faith, Love, and Eternal Wonders
+  </h2>
+  </div>
+  <div class="owl-carousel owl-theme" id="south_zone">
+    <div class="item">
+      <div class="card">
+        <img src="images/BadshahiMosque.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Badshahi Mosque</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Pakistan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+   <div class="item">
+      <div class="card">
+        <img src="images/RohtasFort.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Rohtas Fort</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Pakistan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+   <div class="item">
+      <div class="card">
+        <img src="images/tajmahal.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Taj Mahal</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>India</p>
+          </div>
+        </div>
+      </div>
+    </div>
+   <div class="item">
+      <div class="card">
+        <img src="images/shalimargardens.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Shalimar Gardens</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Pakistan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  <div class="item">
+      <div class="card">
+        <img src="images/TaxilaRuins.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Taxila Ruins</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Pakistan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  <div class="item">
+      <div class="card">
+        <img src="images/QutubMinar.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Qutub Minar</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>India</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <div class="item">
+      <div class="card">
+        <img src="images/lotustemple.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Lotus Temple</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>India</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  <div class="item">
+      <div class="card">
+        <img src="images/PyramidsofGiza.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Pyramids of Giza</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Egypt</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  <div class="item">
+      <div class="card">
+        <img src="images/MachuPicchu.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Machu Picchu</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Peru</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="card">
+        <img src="images/ChristtheRedeemer.jpg" class="rounded-3 img-fluid" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Christ the Redeemer</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Brazil</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="d-flex align-items-center justify-content-center mb-3">
+    <i class="bi bi-hourglass-split fs-2 me-2"
+    style="color: #1a1a1a;" 
+     data-aos="fade-right" 
+     data-aos-duration="1000"></i>
+     <h2 class="mb-0 fw-bold fs-3" 
+      style="color: #1a1a1a;" 
+      data-aos="fade-up" 
+      data-aos-duration="1000" 
+      data-aos-delay="100">
+    Where Civilization Wrote Its Masterpieces
+  </h2>
+  </div>
+  <div class="owl-carousel owl-theme" id="west_zone">
+    <div class="item">
+      <div class="card">
+        <img src="images/eiffel_2.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Eiffel Tower</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>France</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ <div class="item">
+      <div class="card">
+        <img src="images/west_carousel.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Colosseum</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Italy</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ <div class="item">
+      <div class="card">
+        <img src="images/LeaningTowerofPisa.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Leaning Tower of Pisa</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Italy</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ <div class="item">
+      <div class="card">
+        <img src="images/Parthenon.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Parthenon</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Greece</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ <div class="item">
+      <div class="card">
+        <img src="images/hagiasophia.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Hagia Sophia</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Turkey</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ <div class="item">
+      <div class="card">
+        <img src="images/bluemosque.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Blue Mosque</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Turkey</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ <div class="item">
+      <div class="card">
+        <img src="images/Alhambra.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Alhambra</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Spain</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ <div class="item">
+      <div class="card">
+        <img src="images/SagradaFamília.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Sagrada Família</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Spain</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ <div class="item">
+      <div class="card">
+        <img src="images/Petra.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Petra</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>Jordan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ <div class="item">
+      <div class="card">
+        <img src="images/PalaceofVersailles.jpg" class="img-fluid rounded-3" style="height: 230px;">
+        <div class="card-body">
+          <h4 class="card-title">Palace of Versailles</h4>
+          <div class="card-text">
+            <p><i class="bi bi-geo-alt-fill"></i>France</p>
+          </div>
+        </div>
+      </div>
+    </div>
+   
+
+  </div>
+  </div>
+   </section>
+   <!-- map -->
+    <div class="d-flex align-items-center justify-content-center mb-3">
+     <i class="bi bi-geo-alt-fill text-warning fs-2 me-2" 
+     style="color: #1a1a1a;" 
+     data-aos="fade-right" 
+     data-aos-duration="1000">
+  </i> 
+  <h2 class="mb-0 fw-bold fs-1" 
+      style="color: #1a1a1a;" 
+      data-aos="fade-up" 
+      data-aos-duration="1000" 
+      data-aos-delay="200">
+    Explore the World’s Heritage Through Our Interactive Map
+  </h2>
+    </div>
+    <section id="map"> 
+    </section>
+    <!-- travel options -->
+     <section id="traveloptions" class="py-5">
+    <div class="container">
+      <div class="row mb-5">
+      <div class="col-12 text-center">
+        <h2 class="mt-5 mb-1 text-center fw-bold fs-1" style="color: #1a1a1a;" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+          <i class="bi bi-airplane-fill text-warning me-2" data-aos="fade-right" data-aos-duration="1000"></i>Travel & Explore</h2>
+        <p style="color: #996515" class="mt-2 text-center fw-semibold fst-italic fs-4">Explore Famous Monuments, One Journey at a Time.</p>
+      </div>
+    </div>
+    <div class="row g-4 mb-5">
+      <!-- wall of china -->
+     <div class="col-sm-12 col-md-6 col-lg-4" data-aos="fade-right" data-aos-delay="0" data-aos-duration="1000">
+        <div class="card h-100 shadow rounded-3">
+          <img src="images/north_carousel.jpg" class="card-img-top rounded-2 img-fluid" alt="Great Wall of China">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Great Wall of China</h5>
+            <p class="card-text fst-italic">Nearest Airport: Beijing Capital International Airport (PEK). Flights from Pakistan: Karachi, Lahore, Islamabad.</p>
+            <a href="https://www.sastaticket.pk/flights" target="_blank" class="btn btn-outline-warning btn-lg mt-3 justify-content-center" >Book from Pakistan</a>
+            <a href="https://www.united.com/en-us/flights-to-beijing" target="_blank" class="btn btn-outline-warning btn-lg mt-3">International Booking</a>
+          </div>
+        </div>
+      </div>
+      <!-- taj mahal -->
+       <div class="col-sm-12 col-md-6 col-lg-4"data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000" >
+        <div class="card h-100 shadow rounded-3">
+          <img src="images/tajmahal.jpg" class="card-img-top rounded-2 img-fluid" alt="Taj Mahal">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Taj Mahal</h5>
+            <p class="card-text fst-italic">Nearest Airport: Indira Gandhi International Airport (DEL). Flights from Pakistan: Karachi, Lahore, Islamabad.</p>
+            <a href="https://www.sastaticket.pk/flights" target="_blank" class="btn btn-outline-warning btn-lg mt-3
+            justify-content-center">Book from Pakistan</a>
+            <a href="https://www.airindia.in/" target="_blank" class="btn btn-outline-warning btn-lg mt-3 justify-content-center">International Booking</a>
+          </div>
+        </div>
+      </div>
+      <!-- colosseum -->
+       <div class="col-sm-12 col-md-6 col-lg-4"data-aos="fade-left" data-aos-delay="400" data-aos-duration="1000" >
+        <div class="card h-100 shadow rounded-3" >
+          <img src="images/west_carousel.jpg" class="card-img-top rounded-2 img-fluid" alt="Colosseum">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Colosseum</h5>
+            <p class="card-text fst-italic">Nearest Airport: Leonardo da Vinci International Airport (FCO). Flights from Pakistan: Karachi, Lahore, Islamabad.</p>
+            <a href="https://www.sastaticket.pk/flights" target="_blank" class="btn btn-outline-warning btn-lg mt-3 justify-content-center" >Book from Pakistan</a>
+            <a href="https://www.italia.it/en/travel-in-italy/flights" target="_blank" class="btn btn-outline-warning btn-lg mt-3 justify-content-center">International Booking</a>
+          </div>
+        </div>
+      </div>
+      <!-- machhu picchu -->
+       <div class="col-sm-12 col-md-6 col-lg-4"data-aos="fade-left" data-aos-delay="0" data-aos-duration="1000" >
+        <div class="card h-100 shadow rounded-3">
+          <img src="images/MachuPicchu.jpg" class="card-img-top rounded-2 img-fluid" alt="Machu Picchu">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Machu Picchu</h5>
+            <p class="card-text fst-italic">Nearest Airport: Alejandro Velasco Astete International Airport (CUZ). Flights from Pakistan: Via Lima connecting flights.</p>
+            <a href="https://www.sastaticket.pk/flights" target="_blank" class="btn btn-outline-warning btn-lg mt-3 justify-content-center" >Book from Pakistan</a>
+            <a href="https://www.peru.travel/en-us" target="_blank" class="btn btn-outline-warning btn-lg mt-3 justify-content-center" >International Booking</a>
+          </div>
+        </div>
+      </div>
+       <!--christ the redeemer  -->
+        <div class="col-sm-12 col-md-6 col-lg-4"data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000" >
+        <div class="card h-100 shadow rounded-3" >
+          <img src="images/ChristtheRedeemer.jpg" class="card-img-top rounded-2 img-fluid " alt="Christ the Redeemer">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Christ the Redeemer</h5>
+            <p class="card-text fst-italic">Nearest Airport: Rio de Janeiro–Galeão International Airport (GIG). Flights from Pakistan: Via Dubai or Doha connecting flights.</p>
+            <a href="https://www.sastaticket.pk/flights" target="_blank" class="btn btn-outline-warning btn-lg mt-3 justify-content-center" >Book from Pakistan</a>
+            <a href="https://www.latam.com/en_us/" target="_blank" class="btn btn-outline-warning btn-lg mt-3 justify-content-center">International Booking</a>
+          </div>
+        </div>
+      </div>
+      <!-- stonehenge -->
+       <div class="col-sm-12 col-md-6 col-lg-4" data-aos="fade-right" data-aos-delay="400" data-aos-duration="1000">
+        <div class="card h-100 shadow rounded-3">
+          <img src="images/stonehenge.jpg" class="card-img-top rounded-2 img-fluid" alt="Stonehenge">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Stonehenge</h5>
+            <p class="card-text fst-italic" >Nearest Airport: London Heathrow Airport (LHR). Flights from Pakistan: Karachi, Lahore, Islamabad.</p>
+            <a href="https://www.sastaticket.pk/flights" target="_blank" class="btn btn-outline-warning btn-lg mt-3 justify-content-center">Book from Pakistan</a>
+            <a href="https://www.britishairways.com" target="_blank" class="btn btn-outline-warning btn-lg mt-3 justify-content-center">International Booking</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    </div>
+
+     </section>
+  <!-- about -->
+  <section id="about">
+ <div class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6 col-lg-5 mb-4 mb-md-0">
+      <img src="images/about.jpg" class="img-fluid rounded custom-img" style="height: 500px; width:500px;
+      "  >
+    </div>
+     <div class="col-md-6 col-lg-7">
+      <div class="ps-md-4">   
+          <h2 class="mb-3 border-start border-5 border-primary ps-3 fw-bold " style="color: #1a1a1a;"data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1200">About TimeVoyager</h2>
+        
+        <p class="fs-5">
+       <b> TimeVoyager </b> is an educational platform created to bring the <b>world’s greatest monuments and wonders </b> closer to learners, history enthusiasts, and curious minds. Our goal is to make exploring history simple, engaging, and visually appealing.
+        </p>
+        <p class="fs-5">
+       We divide monuments into <b>Zones (North, South, East, West)</b> and highlight the Seven Wonders of the World, giving you structured knowledge that’s easy to follow. Each monument comes with its <b>history, images, and quick facts,</b> along with a downloadable Word guide for deeper study.
+        </p>
+        <p class="fs-5">More than just facts and dates, <b>TimeVoyager inspires curiosity, </b> allowing you to see how civilizations rose, how cultures connected, and how humanity’s greatest achievements still shape our world today.</p>
+        <p class="fs-5">
+          Whether you are a student working on an assignment, a teacher searching for classroom resources, or just someone who loves history, TimeVoyager is your <b>
+           portal to the past</b>.
+        </p>
+      </div>
+    </div>
+  </div>
+  </div>
+  </section>
+<!-- reviews -->
+<section id="reviews">
+    <div class="container">
+    <div class="text-center mb-5 mt-5" data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1200">
+      <h2 class="mb-1 mt-5 text-center fw-bold" style="color: #1a1a1a;"><i class="bi bi-stars"></i> Voices of Knowledge</h2>
+      <p class="mb-4 mt-2 text-center fs-4 fst-italic fw-semibold" style="color: #996515;">Feedback from learners and enthusiasts of TimeVoyager</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="list-group">
+
+          <!-- Review 1 -->
+          <div class="list-group-item rounded-3 mb-4 p-4  custom-rev" style="border: 2px solid #b87333;">
+            <div class="pb-2 text-warning">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <h5 class="mb-2 fw-semibold">"Engaging and Informative"</h5>
+            <p>"An absolute treasure! I loved how everything about the Seven Wonders and other monuments is presented so beautifully. The design feels modern yet historic at the same time."</p>
+            <p class="fst-italic text-end mb-0">— Hassan, History Enthusiast</p>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="list-group-item  rounded-3 mb-4 p-4 custom-rev">
+            <div class="pb-2 text-warning">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <h5 class="mb-2 fw-semibold">Brings History to Life</h5>
+            <p>“TimeVoyager makes monuments feel more than just names in a textbook. It’s like taking a journey through time."</p>
+            <p class="fst-italic text-end mb-0">— Sara, Learner</p>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="list-group-item rounded-3 mb-4 p-4 custom-rev">
+            <div class="pb-2 text-warning">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <h5 class="mb-2 fw-semibold">"Helpful for My Assignment"</h5>
+            <p>"TimeVoyager made my history project so much easier. The downloadable guides are a brilliant idea — very detailed and user-friendly."</p>
+            <p class="fst-italic text-end mb-0">— Natasha R., Student</p>
+          </div>        
+          <!-- review-4 -->
+          <div class="list-group-item rounded-3 p-4 custom-rev">
+            <div class="pb-2 text-warning">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+             <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <h5 class="mb-2 fw-semibold">"Feels Like a Journey"</h5>
+            <p>"It feels like traveling the world from my screen. The attention to detail in descriptions and the easy download option make it stand out.”"</p>
+            <p class="fst-italic text-end mb-0">— Ayesha, Student</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- feedback section -->
+ <section id="feedback">
+  <div class="container">
+    <div class="row justify-content-center">
+    <div class="col-lg-10">
+      <div class="text-center mb-1 mt-5">
+        <div class="mb-3 mt-5" data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1200">
+       <h2 class="fw-bold mb-1 mt-5 text-center " style="color: #1a1a1a;">We Value Your Feedback</h2>
+     <p class=" mt-2 text-center fs-4 fst-italic fw-semibold" style="color: #996515;">Share your thoughts about TimeVoyager</p>
+      </div>
+      <div class="pb-2 text-warning custom-star">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+             <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+      </div>
+       <form class="mx-auto" id="feedbackform">
+        <div class="mb-3  ">
+          <input type="text" class="form-control rounded-3 custom-feedback" placeholder="Your name" autocomplete="off" id="feedback_name"></div>
+      <div class="mb-3">
+        <textarea class="form-control rounded-3 custom-feedback " rows="4" placeholder="Write your feedback here..." style="height: 200px;" id="feedback-text" ></textarea>
+      </div>
+      <button class="btn btn-warning btn-lg px-4" id="submit" type="submit">
+        <i class="bi bi-chat-dots-fill"></i>
+           Submit Feedback</button>
+           
+          </form>
+          <div class="message" id="messageBox"></div>
+         
+      </div>
+      </div>
+      </div>
+      </div>
+ </section>
+ <!-- contact -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1200">
+      <h2 class="fw-bold mb-1 mt-2 text-center" style="color: #1a1a1a;">
+        <i class="bi bi-key text-warning me-2"></i>
+      Unlock Ancient Secrets</h2>
+      <p class="mt-2 text-center fs-4 fst-italic fw-semibold" style="color: #996515;">
+        Have a question or business proposal? Use the form below to get in touch with time Voyager
+      </p>
+    </div>
+     <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <form class="p-4 rounded-3 mx-auto" id="contactform">
+       <!-- Email Field -->
+          <div class="mb-4">
+            <label for="email" class="form-label">Email Address</label>
+            <div class="input-group">
+              <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+              <input type="email" class="form-control custom-input" id="email" placeholder="abcd@gmail.com" required>
+              <span class="input-group-text">
+                <span class="tt" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Enter an email address we can reply to.">
+                  <i class="bi bi-question-circle text-muted"></i>
+                </span>
+              </span>
+            </div>
+          </div>
+        <!-- Name Field -->
+          <div class="mb-4">
+            <label for="name-1" class="form-label">Your Name</label>
+            <div class="input-group">
+              <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+              <input type="text" class="form-control custom-input" id="name-1" placeholder="Jhon" required>
+              <span class="input-group-text">
+                <span class="tt" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Your full name helps us personalize our response.">
+                  <i class="bi bi-question-circle text-muted"></i>
+                </span>
+              </span>
+            </div>
+          </div>
+     <!-- Subject Dropdown -->
+          <div class="mb-5">
+            <label for="subject" class="form-label">What is your question about?</label>
+            <div class="input-group mb-5">
+              <span class="input-group-text"><i class="bi bi-chat-right-dots-fill"></i></span>
+              <select class="form-select custom-input text-muted" id="subject">
+                  <option value="general" selected>General Inquiry</option>
+            <option value="collaboration">Collaboration Request</option>
+            <option value="media">Media/Press</option>
+            <option value="monument">Historical Monument Question</option>
+            <option value="technical">Website/Technical Issue</option>
+            <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+<!-- Textarea -->
+          <div class="form-floating mb-4">
+            <textarea id="query" class="form-control" placeholder="Your message here..." style="height: 140px;" ></textarea>
+            <label for="query">Your Message</label>
+          </div>
+        <!-- Submit Button -->
+          <div class="text-center">
+            <button type="submit" class="btn btn-outline-warning px-4 py-2">
+              <i class="bi bi-send-fill me-2"></i>Send Message
+            </button>
+          </div>
+
+        </form>
+        <div class="message" id="message-1"></div>
+  </div>
+  </div>
+  </div>
+</section>
+  <footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">      
+      <!-- Brand -->
+      <div class="col-12 col-md-6 mb-3">
+        <h4 class="fw-bold">TimeVoyager</h4>
+        <p class="fs-5">
+          Explore timeless monuments, uncover hidden stories, 
+          and journey through the heritage that shaped our world.
+        </p>
+      </div>
+      <!-- Quick Links -->
+      <div class="col-12 col-md-6">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#wonders" class="text-light text-decoration-none fs-5">7 Wonders</a></li>
+          <li><a href="#zones" class="text-light text-decoration-none fs-5">Zones</a></li>
+          <li><a href="#gallery" class="text-light text-decoration-none fs-5">Gallery</a></li>
+          <li><a href="#traveloptions" class="text-light text-decoration-none fs-5">Travel Options</a></li>
+          <li><a href="#about" class="text-light text-decoration-none fs-5">About</a></li>
+          <li><a href="#reviews" class="text-light text-decoration-none fs-5">Reviews</a></li>
+          <li><a href="#feedback" class="text-light text-decoration-none fs-5">Feedback</a></li>
+          <li><a href="#contact" class="text-light text-decoration-none fs-5">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="bg-light">
+    <div class="text-center fs-6">
+      © 2025 TimeVoyager. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- bootstrap js -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<!-- owl carousel js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<!-- aos js -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<!-- map js cdn -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  $(document).ready(function(){
+    $('.tt').each(function() {
+    new bootstrap.Tooltip(this);
+});
+
+  $('#feedbackform').submit(function(e) {
+      e.preventDefault(); 
+
+      let fb = $('#feedback-text').val().trim();
+      let name = $('#feedback_name').val().trim();
+
+      if (fb === "" || name === "") {
+        $('#messageBox').html('<b><i class="bi bi-exclamation-triangle-fill text-warning"></i> Please write your feedback</b>');
+        
+      } else {
+        $('#messageBox').html('<b><i class="bi bi-check-circle-fill text-success"></i> Thank you! ' + name + ' Your feedback has been submitted</b>');
+        $('#feedback-text').val('');
+        $("#feedback_name").val('');
+      }
+    }) 
+    $('#contactform').submit(function(event) {
+      event.preventDefault();
+
+      let contactname = $('#name-1').val().trim();
+      let email = $('#email').val().trim();
+      let query = $('#query').val().trim();
+
+      if (!contactname || !email || !query) {
+        $('#message-1').html("<h3><i class='bi bi-exclamation-triangle-fill text-warning'></i> Please fill all the fields</h3>");
+        return;
+      }else{
+      let safeName = $('<div>').text(contactname).html();
+
+      $('#message-1').html('<h3><i class="bi bi-check-circle-fill text-success"></i> Thank you ' + safeName + '! Your message has arrived like an ancient scroll. Our historians are reading it as we speak.</h3>');
+      $('.custom-input').val('');
+      $('#query').val('');
+      }
+    });
+    
+      $("#north_zone").owlCarousel({
+        loop:true,
+        margin:20,
+        nav:true,
+        dots:true,
+        autoplay:true,
+        autoplayTimeout:4000,
+        responsive:{
+          0:{ items:1 },
+          600:{ items:2 },
+          1000:{ items:3 }
+         
+        }
+      });
+   $("#east_zone").owlCarousel({
+        loop:true,
+        margin:20,
+        nav:true,
+        dots:true,
+        autoplay:true,
+        autoplayTimeout:4000,
+        responsive:{
+          0:{ items:1 },
+          600:{ items:2 },
+          1000:{ items:3 }
+        }
+      });
+   $("#south_zone").owlCarousel({
+        loop:true,
+        margin:20,
+        nav:true,
+        dots:true,
+        autoplay:true,
+        autoplayTimeout:4000,
+        responsive:{
+          0:{ items:1 },
+          600:{ items:2 },
+          1000:{ items:3 }
+        }
+      });
+   $("#west_zone").owlCarousel({
+        loop:true,
+        margin:20,
+        nav:true,
+        dots:true,
+        autoplay:true,
+        autoplayTimeout:4000,
+        responsive:{
+          0:{ items:1 },
+          600:{ items:2 },
+          1000:{ items:3 }
+        }
+      });
+      AOS.init();
+    $(window).on('load', function(){
+         AOS.refresh();
+        });  
+  })
+  //geolocation
+   var map = L.map('map').setView([20, 0], 2);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+        // Geolocation
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(function (pos) {
+                var lat = pos.coords.latitude;
+                var lng = pos.coords.longitude;
+                L.marker([lat, lng]).addTo(map)
+                    .bindPopup("You are here").openPopup();
+                map.setView([lat, lng], 13);
+            });
+        }
+
+        var pins = [
+            { lat: 48.8584, lng: 2.2945, label: "Eiffel Tower – France" },
+            { lat: 41.8902, lng: 12.4922, label: "Colosseum – Italy" },
+            { lat: 51.1789, lng: -1.8262, label: "Stonehenge – UK" },
+            { lat: 37.1761, lng: -3.5881, label: "Alhambra – Spain" },
+            { lat: 47.5576, lng: 10.7498, label: "Neuschwanstein Castle – Germany" },
+            { lat: 55.7525, lng: 37.6231, label: "St. Basil’s Cathedral – Russia" },
+            { lat: 41.0086, lng: 28.9802, label: "Hagia Sophia – Turkey" },
+            { lat: 43.7230, lng: 10.3966, label: "Leaning Tower of Pisa – Italy" },
+
+
+            { lat: 40.4319, lng: 116.5704, label: "Great Wall – China" },
+            { lat: -7.6079, lng: 110.2038, label: "Borobudur Temple – Indonesia" },
+            { lat: 13.4125, lng: 103.8667, label: "Angkor Wat – Cambodia" },
+            { lat: 34.9949, lng: 135.7850, label: "Kiyomizu-dera – Japan" },
+            { lat: 27.1751, lng: 78.0421, label: "Taj Mahal – India" },
+            { lat: 27.3274, lng: 68.1370, label: "Mohenjo Daro – Pakistan" },
+
+
+            { lat: 40.6892, lng: -74.0445, label: "Statue of Liberty – USA" },
+            { lat: -13.1631, lng: -72.5450, label: "Machu Picchu – Peru" },
+            { lat: 20.6843, lng: -88.5678, label: "Chichen Itza – Mexico" },
+            { lat: -22.9519, lng: -43.2105, label: "Christ the Redeemer – Brazil" },
+
+
+            { lat: -33.8568, lng: 151.2153, label: "Sydney Opera House – Australia" },
+            { lat: -33.9628, lng: 18.4098, label: "Table Mountain – South Africa" },
+            { lat: 12.0326, lng: 39.0470, label: "Lalibela Rock-Hewn Churches – Ethiopia" },
+            { lat: 29.9792, lng: 31.1342, label: "Pyramids of Giza – Egypt" }
+        ];
+
+        pins.forEach(p => {
+            L.marker([p.lat, p.lng]).addTo(map)
+                .bindPopup(p.label)
+                .bindTooltip(p.label, { permanent: true, direction: "top" });
+        });
+      
+        
+</script>
+</body>
+</html>
